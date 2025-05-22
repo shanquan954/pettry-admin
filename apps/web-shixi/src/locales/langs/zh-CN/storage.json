@@ -1,0 +1,11 @@
+{
+  "createTime": "上传时间",
+  "list": "存储列表",
+  "mimetype": "媒体类型",
+  "name": "存储",
+  "originalName": "文件名",
+  "size": "文件大小",
+  "storage": "存储类型",
+  "title": "存储管理",
+  "url": "地址"
+}

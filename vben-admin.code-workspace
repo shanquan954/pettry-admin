@@ -17,6 +17,10 @@
       "path": "apps/web-naive",
     },
     {
+      "name": "@vben/web-shixi",
+      "path": "apps/web-shixi",
+    },
+    {
       "name": "@vben/docs",
       "path": "docs",
     },

@@ -1,0 +1,11 @@
+{
+  "createTime": "UploadTime",
+  "list": "StorageList",
+  "mimetype": "Mime type",
+  "name": "Storage",
+  "originName": "originName",
+  "size": "Size",
+  "storage": "Storage",
+  "title": "Storage Management",
+  "url": "Url"
+}
