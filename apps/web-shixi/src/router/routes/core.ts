@@ -1,11 +1,11 @@
 import type { RouteRecordRaw } from 'vue-router';
 
 import { LOGIN_PATH } from '@vben/constants';
+import { preferences } from '@vben/preferences';
 
 import { AuthPageLayout, BasicLayout } from '#/layouts';
 import { $t } from '#/locales';
 import Login from '#/views/_core/authentication/login.vue';
-import { preferences } from '@vben/preferences';
 
 /** 全局404页面 */
 const fallbackNotFoundRoute: RouteRecordRaw = {

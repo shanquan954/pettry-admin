@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import type { ShixiUserInfo } from '#/store';
 
 import { computed, ref } from 'vue';
 
@@ -11,7 +12,6 @@ import { message } from 'ant-design-vue';
 
 import { useVbenForm } from '#/adapter/form';
 import { updateUserInfoApi, upload } from '#/api';
-import type  ShixiUserInfo  from '#/store';
 
 defineOptions({
   name: 'Profile',
@@ -87,7 +87,7 @@ const [Modal, modalApi] = useVbenModal({
       userStore.setUserInfo({
         ...userStore.userInfo,
         ...data,
-      } as ShixiUserInfo );
+      } as ShixiUserInfo);
       message.success({
         content: '成功更新用户信息',
         duration: 2,

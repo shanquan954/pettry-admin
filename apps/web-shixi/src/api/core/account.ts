@@ -1,5 +1,6 @@
-import { requestClient } from '#/api/request';
 import type { ShixiUserInfo } from '#/store';
+
+import { requestClient } from '#/api/request';
 
 /**
  * 获取用户信息
@@ -12,7 +13,9 @@ export async function getUserInfoApi() {
  * 更新用户信息
  */
 export async function updateUserInfoApi(
-  data: Partial<Pick<ShixiUserInfo, 'avatar' | 'email' | 'nickname' | 'phone'>> & {
+  data: Partial<
+    Pick<ShixiUserInfo, 'avatar' | 'email' | 'nickname' | 'phone'>
+  > & {
     password?: string;
   },
 ) {

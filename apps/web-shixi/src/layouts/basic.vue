@@ -19,7 +19,8 @@ import { useAuthStore } from '#/store';
 import LoginForm from '#/views/_core/authentication/login.vue';
 import ChangePassword from '#/views/system/account/changePassword.vue';
 import Profile from '#/views/system/account/profile.vue';
-import { MdiProfile, MdiPassword } from '../utils/icons';
+
+import { MdiPassword, MdiProfile } from '../utils/icons';
 
 const notifications = ref<NotificationItem[]>([
   {

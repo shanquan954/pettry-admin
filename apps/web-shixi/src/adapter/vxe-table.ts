@@ -75,7 +75,7 @@ setupVbenVxeTable({
       renderTableDefault(renderOpts, { row }) {
         const { props } = renderOpts;
         const text =
-          props?.text instanceof Function ? props?.text(row) : props?.text;
+          typeof props?.text === 'function' ? props?.text(row) : props?.text;
         const attr: Record<string, any> = {
           size: 'small',
           type: 'link',
@@ -83,7 +83,7 @@ setupVbenVxeTable({
         };
         if (props?.href) {
           const href =
-            props?.href instanceof Function ? props?.href(row) : props?.href;
+            typeof props?.href === 'function' ? props?.href(row) : props?.href;
           Object.assign(attr, { href });
           if (isImage(href)) {
             return h(
@@ -277,7 +277,7 @@ setupVbenVxeTable({
 
         if (attrs?.hideOperation) {
           hideOperations =
-            attrs?.hideOperation instanceof Function
+            typeof attrs?.hideOperation === 'function'
               ? attrs?.hideOperation(row)
               : attrs?.hideOperation;
         }

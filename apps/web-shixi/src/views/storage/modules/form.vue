@@ -1,6 +1,4 @@
 <script lang="ts" setup>
-import type { DataNode } from 'ant-design-vue/es/tree';
-
 import type { SystemRoleApi } from '#/api/system/role';
 
 import { computed, ref } from 'vue';
