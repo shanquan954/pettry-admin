@@ -1,6 +1,6 @@
 {
   "name": "@vben/web-shixi",
-  "version": "5.5.7",
+  "version": "5.5.8",
   "homepage": "https://vben.pro",
   "bugs": "https://github.com/vbenjs/vue-vben-admin/issues",
   "repository": {
@@ -44,12 +44,14 @@
     "@vueuse/core": "catalog:",
     "ant-design-vue": "catalog:",
     "dayjs": "catalog:",
+    "json-bigint": "catalog:",
     "pinia": "catalog:",
     "socket.io-client": "^4.8.1",
     "vue": "catalog:",
     "vue-router": "catalog:"
   },
   "devDependencies": {
+    "@types/json-bigint": "catalog:",
     "code-inspector-plugin": "^0.20.10"
   }
 }
