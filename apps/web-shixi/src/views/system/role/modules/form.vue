@@ -7,7 +7,7 @@ import type { SystemRoleApi } from '#/api/system/role';
 
 import { computed, ref } from 'vue';
 
-import { useVbenDrawer, VbenTree } from '@vben/common-ui';
+import { Tree, useVbenDrawer } from '@vben/common-ui';
 import { IconifyIcon } from '@vben/icons';
 
 import { message, Spin } from 'ant-design-vue';
@@ -104,7 +104,7 @@ function getNodeClass(node: Recordable<any>) {
     <Form>
       <template #menus="slotProps">
         <Spin :spinning="loadingPermissions">
-          <VbenTree
+          <Tree
             :tree-data="permissions"
             multiple
             bordered
@@ -119,7 +119,7 @@ function getNodeClass(node: Recordable<any>) {
               <IconifyIcon v-if="value.meta.icon" :icon="value.meta.icon" />
               {{ $t(value.meta.title) }}
             </template>
-          </VbenTree>
+          </Tree>
         </Spin>
       </template>
     </Form>
