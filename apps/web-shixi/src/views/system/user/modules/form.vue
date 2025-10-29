@@ -28,7 +28,9 @@ const [Drawer, drawerApi] = useVbenDrawer({
     const { valid } = await formApi.validate();
     if (!valid) return;
     const values = await formApi.getValues();
-    values.avatar = values.avatar[0]?.response?.url || values.avatar[0].url;
+    if (values.avatar) {
+      values.avatar = values.avatar[0]?.response?.url || values.avatar[0].url;
+    }
     drawerApi.lock();
     (id.value ? updateUserApi(id.value, values) : createUserApi(values))
       .then(() => {
