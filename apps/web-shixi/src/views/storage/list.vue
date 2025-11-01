@@ -11,8 +11,7 @@ import { downloadFileFromImageUrl } from '@vben/utils';
 import { message } from 'ant-design-vue';
 
 import { useVbenVxeGrid } from '#/adapter/vxe-table';
-import { getStorageList } from '#/api';
-import { deleteRole } from '#/api/system/role';
+import { deleteStorage, getStorageList } from '#/api';
 import { $t } from '#/locales';
 
 import { useColumns, useGridFormSchema } from './data';
@@ -88,7 +87,7 @@ function onDelete(row: StorageApi.Storage) {
     duration: 0,
     key: 'action_process_msg',
   });
-  deleteRole(row.id)
+  deleteStorage([row.id])
     .then(() => {
       message.success({
         content: $t('ui.actionMessage.deleteSuccess', [row.name]),
